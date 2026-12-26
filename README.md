@@ -4,30 +4,50 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Welcome Banner">
 </div>
 
-### 📊 Data Scientist | Economics Enthusiast | Kaggle Expert
+### Observability and machine learning engineer in Luxembourg
 
-I am highly interested in the intersection of **Statistics, Economics, and Data Science**. This is my personal GitHub account where I keep my fun, experimental projects (all my professional work lives in private repos!).
+I work on monitoring (Zabbix, Grafana, CMDB) and I teach machine learning and Python. What I like most is when the two meet: watching AI models in production, and using simple rules or models to make alerts less noisy.
 
----
-
-### 🔭 What I'm Up To
-- 🌱 **Currently Mastering:** Expert-level **SQL**, advanced **Python**, and deep-diving into **Mathematics**.
-- 💞️ **Looking to Collaborate On:** Econometrics and ecological problem-solving.
-- 🚧 **Building:** *WhatsNOW?* (or *WhatzNext?!*) — a streamlined app designed to help users focus on current events and immediate tasks.
-- 🎯 **Objectives:** Teaching Machine Learning, Centrale Marseille, and exploring Finance.
+This is my personal account. I make these projects on my own time, with public or invented data.
 
 ---
 
-### 🏆 Achievements & Highlights
-* **Kaggle:** Reached ✨ **Expert** ✨ status! ([Check out my profile](https://www.kaggle.com/sitrakamatthew) | [The Celebration](https://www.kaggle.com/discussions/general/410189))
-* **Streamlit App:** Built and deployed [TextFORMAT.co](https://textformat.streamlit.app/) (A tool for formatting LinkedIn text).
-* **Content Creation:** Running my [YouTube Channel](https://www.youtube.com/@sitrakaforler1896).
+### 🔭 Projects
+
+**Monitoring and IT operations**
+- [servicedesk-agent](https://github.com/Sitraka17/servicedesk-agent): 12 Zabbix alerts at 3 am, 1 real cause. It uses the CMDB dependencies to fold the storm into one incident.
+- [cmdb-doctor](https://github.com/Sitraka17/cmdb-doctor): checks a CMDB export offline. Duplicates, stale CIs, broken links.
+
+**Machine learning and Luxembourg**
+- [lb-whisper](https://github.com/Sitraka17/lb-whisper): Whisper fine-tuned on Luxembourgish with open data. You can [try it in your browser](https://huggingface.co/spaces/SitrakaForler/lb-whisper-demo).
+- [lux-solaire](https://github.com/Sitraka17/lux-solaire): solar power in Luxembourg, commune by commune, on [solaire.sitraka.lu](https://solaire.sitraka.lu).
+
+**Tools for reading and writing**
+- [ZeRegLens](https://github.com/Sitraka17/ZeRegLens): a browser extension to read EU regulation (DORA, NIS2) without getting lost.
+- [latexci.com](https://latexci.com): free LaTeX tools in the browser.
 
 ---
 
-### 🌐 Connect With Me & Cool Stuff
-* 🌍 **Personal Website:** [sitraka.fr](https://www.sitraka.fr/)
-* 🖥️ **Interactive CV:** [Personal Reactive Website](https://sitraka17.github.io/)
+### 🎓 Teaching
+
+- Machine learning at Centrale Méditerranée in Marseille: [course repository](https://github.com/Sitraka17/Centrale_Marseille_ML)
+- Python and SQL for economists at Durham University: [workshop repository](https://github.com/Sitraka17/durham-python-sql-2026)
+- Data analytics at Université Catholique de Lille: [course notebooks](https://github.com/Sitraka17/data-analytics-for-business)
+
+---
+
+### 🏆 And also
+
+* **Kaggle:** [Expert](https://www.kaggle.com/sitrakamatthew) ✨ ([the celebration](https://www.kaggle.com/discussions/general/410189))
+* **YouTube:** [Sitraka the Engineer](https://www.youtube.com/@sitrakaforler1896)
+* **Streamlit:** [TextFORMAT](https://textformat.streamlit.app/), to format LinkedIn posts
+
+---
+
+### 🌐 Find me
+
+* 🌍 **Website:** [sitraka.lu](https://sitraka.lu)
+* 🖥️ **Interactive CV:** [sitraka17.github.io](https://sitraka17.github.io/)
 * 💼 **LinkedIn:** [Sitraka Matthieu Forler](https://www.linkedin.com/in/sitraka-matthieu-forler/)
 
 ---
@@ -35,6 +55,8 @@ I am highly interested in the intersection of **Statistics, Economics, and Data 
 ### 🛠️ Languages & Tools
 
 <p align="left">
+  <a href="https://www.zabbix.com/" target="_blank"><img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" /></a>
+  <a href="https://grafana.com/" target="_blank"><img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" /></a>
   <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
   <a href="https://it.wikipedia.org/wiki/Structured_Query_Language" target="_blank"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" /></a>
   <a href="https://jupyter.org/" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter" /></a>
