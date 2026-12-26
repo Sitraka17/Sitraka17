@@ -4,42 +4,55 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Welcome Banner">
 </div>
 
-### Observability and machine learning engineer in Luxembourg
+### Observability, machine learning and finance data engineer in Luxembourg
 
-I work on monitoring (Zabbix, Grafana, CMDB) and I teach machine learning and Python. What I like most is when the two meet: watching AI models in production, and using simple rules or models to make alerts less noisy.
+I keep IT systems visible (Zabbix, Grafana, Prometheus, Splunk, CMDB), and I build data and machine learning tools for finance. What I like most is when the two meet: knowing what an AI model really does once it runs in production, in a bank, in a fund or in an IT team.
 
 This is my personal account. I make these projects on my own time, with public or invented data.
 
 ---
 
-### 🔭 Projects
+### 💶 Finance, funds and quantitative finance
 
-**Monitoring and IT operations**
-- [servicedesk-agent](https://github.com/Sitraka17/servicedesk-agent): 12 Zabbix alerts at 3 am, 1 real cause. It uses the CMDB dependencies to fold the storm into one incident.
-- [cmdb-doctor](https://github.com/Sitraka17/cmdb-doctor): checks a CMDB export offline. Duplicates, stale CIs, broken links.
+Before observability, I worked as a data consultant for the financial sector in Luxembourg:
 
-**Machine learning and Luxembourg**
-- [lb-whisper](https://github.com/Sitraka17/lb-whisper): Whisper fine-tuned on Luxembourgish with open data. You can [try it in your browser](https://huggingface.co/spaces/SitrakaForler/lb-whisper-demo).
-- [lux-solaire](https://github.com/Sitraka17/lux-solaire): solar power in Luxembourg, commune by commune, on [solaire.sitraka.lu](https://solaire.sitraka.lu).
+- **Investment funds and banks:** automated regulatory reporting (AIFM, IFRS 9, FGDL)
+- **Core banking:** Python automation around Avaloq
+- **Data platforms:** data warehouses and large data migrations for finance teams (AWS, Airflow, Talend)
+- **AI for finance teams:** LLM applications, from proof of concept to pilot
 
-**Tools for reading and writing**
-- [ZeRegLens](https://github.com/Sitraka17/ZeRegLens): a browser extension to read EU regulation (DORA, NIS2) without getting lost.
-- [latexci.com](https://latexci.com): free LaTeX tools in the browser.
+On the quantitative side, I studied economics and econometrics at Aix-Marseille School of Economics and followed a summer programme in financial mathematics at Oxford. Today I teach Python, SQL and machine learning to finance students.
+
+- [EcoFinLearn](https://ecofinlearning.com): free Python, SQL and spreadsheet lessons for finance and economics students, in the browser
+- [sql-tutor](https://github.com/Sitraka17/sql-tutor): learn SQL for quantitative finance in your terminal
+
+---
+
+### 🔭 Observability and AI projects
+
+- [servicedesk-agent](https://github.com/Sitraka17/servicedesk-agent): 12 Zabbix alerts at 3 am, 1 real cause. An AIOps agent that uses CMDB dependencies to turn an alert storm into one incident.
+- [cmdb-doctor](https://github.com/Sitraka17/cmdb-doctor): checks the quality of a CMDB export offline. Duplicates, stale CIs, broken links.
+- [ZeRegLens](https://github.com/Sitraka17/ZeRegLens): a browser extension to read EU financial and IT regulation (DORA, NIS2, CSSF, EBA) without getting lost.
+- [lb-whisper](https://github.com/Sitraka17/lb-whisper): Whisper speech recognition fine-tuned on Luxembourgish. You can [try it in your browser](https://huggingface.co/spaces/SitrakaForler/lb-whisper-demo).
+- [lux-solaire](https://github.com/Sitraka17/lux-solaire): open data on solar power in Luxembourg, commune by commune, on [solaire.sitraka.lu](https://solaire.sitraka.lu).
+- [latexci.com](https://latexci.com): free LaTeX tools for students and researchers.
 
 ---
 
 ### 🎓 Teaching
 
-- Machine learning at Centrale Méditerranée in Marseille: [course repository](https://github.com/Sitraka17/Centrale_Marseille_ML)
-- Python and SQL for economists at Durham University: [workshop repository](https://github.com/Sitraka17/durham-python-sql-2026)
-- Data analytics at Université Catholique de Lille: [course notebooks](https://github.com/Sitraka17/data-analytics-for-business)
+- **Centrale Méditerranée, Marseille:** machine learning and data projects for finance ([course repository](https://github.com/Sitraka17/Centrale_Marseille_ML))
+- **Durham University:** advanced Python and SQL for economists ([workshop repository](https://github.com/Sitraka17/durham-python-sql-2026))
+- **Université Catholique de Lille:** data analytics for business ([course notebooks](https://github.com/Sitraka17/data-analytics-for-business))
+- **Aix-Marseille School of Economics and IAE Metz:** corporate strategy and information systems
 
 ---
 
 ### 🏆 And also
 
-* **Kaggle:** [Expert](https://www.kaggle.com/sitrakamatthew) ✨ ([the celebration](https://www.kaggle.com/discussions/general/410189))
+* **Writing:** [articles on Medium](https://medium.com/@sitrakaforler) and columns in AGEFI Luxembourg
 * **YouTube:** [Sitraka the Engineer](https://www.youtube.com/@sitrakaforler1896)
+* **Kaggle:** [Expert](https://www.kaggle.com/sitrakamatthew) ✨ ([the celebration](https://www.kaggle.com/discussions/general/410189))
 * **Streamlit:** [TextFORMAT](https://textformat.streamlit.app/), to format LinkedIn posts
 
 ---
